@@ -4,7 +4,7 @@ Welcome to the stateFormPra wiki!
 
 ## Register form
 
--[Register form](https://github.com/AlbertProfe/basicRegisterForm)
+- [Register form](https://github.com/AlbertProfe/basicRegisterForm)
 
 ## Profile editor
 
