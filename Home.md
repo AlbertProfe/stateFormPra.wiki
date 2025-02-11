@@ -6,9 +6,12 @@ Welcome to the stateFormPra wiki!
 
 - [Register form](https://github.com/AlbertProfe/basicRegisterForm)
 
+![image](https://github.com/user-attachments/assets/c79393ca-4c91-485e-b4aa-4005173fefa5)
+
+
 ## Profile editor
 
-todo
+![image](https://github.com/user-attachments/assets/9200adf0-642e-4577-8031-ec0160da3985)
 
 ## Shopping cart
 
